@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Gourmet | Sabores Elegantes</title>
+    <link rel="stylesheet" href="MenuWeb.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <header>
+        <div class="logo">Sabores Elegantes</div>
+        <div class="tagline">Experiencia gastronómica premium</div>
+    </header>
+    
+    <div class="menu-container">
+        <div class="category-tabs">
+            <div class="tab active" data-category="entradas">Entradas</div>
+            <div class="tab" data-category="principales">Platos Principales</div>
+            <div class="tab" data-category="postres">Postres</div>
+            <div class="tab" data-category="bebidas">Bebidas</div>
+        </div>
+        
+        <!-- Entradas -->
+        <div class="menu-category active" id="entradas">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YnJ1c2NoZXR0YXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Bruschetta" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Bruschetta Clásica</h3>
+                    <p class="food-desc">Pan tostado con tomates frescos, albahaca, ajo y aceite de oliva virgen extra.</p>
+                    <div class="food-price">
+                        <span class="price">$8.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2FsYW1hcmVzfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60" alt="Calamares" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Calamares Crujientes</h3>
+                    <p class="food-desc">Calamares frescos empanizados con nuestra mezcla secreta de especias, servidos con alioli.</p>
+                    <div class="food-price">
+                        <span class="price">$12.50</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2hlZXNlJTIwcGxhdHRlcnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Tabla de quesos" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Tabla de Quesos Artesanales</h3>
+                    <p class="food-desc">Selección de quesos finos acompañados de frutos secos, miel y pan de centeno.</p>
+                    <div class="food-price">
+                        <span class="price">$15.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Platos Principales -->
+        <div class="menu-category" id="principales">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c3RlYWt8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Filete" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Filete Mignon</h3>
+                    <p class="food-desc">Tierno filete de res 250g con salsa de vino tinto, acompañado de puré de papas trufado y espárragos.</p>
+                    <div class="food-price">
+                        <span class="price">$28.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c2FsbW9uJTIwZGlzaHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Salmón" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Salmón a la Parrilla</h3>
+                    <p class="food-desc">Salmón fresco con costra de hierbas, sobre cama de quinoa y vegetales asados, con salsa de eneldo.</p>
+                    <div class="food-price">
+                        <span class="price">$22.50</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1598515214211-89d3c41ae87b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmF2aW9saXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Ravioles" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Raviolis de Trufa</h3>
+                    <p class="food-desc">Raviolis caseros rellenos de queso ricotta y trufa negra, con salsa de mantequilla y salvia.</p>
+                    <div class="food-price">
+                        <span class="price">$19.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Postres -->
+        <div class="menu-category" id="postres">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dGlyYW1pc3V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Tiramisú" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Tiramisú Clásico</h3>
+                    <p class="food-desc">El postre italiano perfecto: capas de bizcocho de soletilla empapado en café y crema de mascarpone.</p>
+                    <div class="food-price">
+                        <span class="price">$7.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2hvY29sYXRlJTIwY2FrZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Pastel de chocolate" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Fondant de Chocolate</h3>
+                    <p class="food-desc">Pastel de chocolate con corazón derretido, acompañado de helado de vainilla y frutos rojos.</p>
+                    <div class="food-price">
+                        <span class="price">$8.50</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1558312651-6bb5c1d79540?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y3JlbWUlMjlicnVsZWV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Crème brûlée" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Crème Brûlée</h3>
+                    <p class="food-desc">Clásica crema catalana con su característica capa de caramelo crujiente, aromatizada con vainilla.</p>
+                    <div class="food-price">
+                        <span class="price">$7.50</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bebidas -->
+        <div class="menu-category" id="bebidas">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29ja3RhaWx8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Cóctel" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Cóctel Signature</h3>
+                    <p class="food-desc">Nuestra especialidad: ginebra artesanal, licor de lavanda, jugo de limón y espuma de rosas.</p>
+                    <div class="food-price">
+                        <span class="price">$12.99</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d2luZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Vino" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Selección de Vinos</h3>
+                    <p class="food-desc">Copa de vino de nuestra selección premium (consultar opciones disponibles con el sommelier).</p>
+                    <div class="food-price">
+                        <span class="price">$9.50 - $18.00</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1551029506-0807df4e2031?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bW9ja3RhaWx8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Mocktail" class="food-image">
+                <div class="food-info">
+                    <h3 class="food-name">Mocktail Tropical</h3>
+                    <p class="food-desc">Refrescante combinación sin alcohol de jugos tropicales, soda y hierbas frescas.</p>
+                    <div class="food-price">
+                        <span class="price">$6.50</span>
+                        <button class="add-btn">Añadir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p>© 2023 Sabores Elegantes. Todos los derechos reservados.</p>
+        <p>Reservaciones: +1 234 567 890</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab');
+            const categories = document.querySelectorAll('.menu-category');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remover clase active de todas las pestañas
+                    tabs.forEach(t => t.classList.remove('active'));
+                    // Añadir clase active a la pestaña clickeada
+                    this.classList.add('active');
+                    
+                    // Ocultar todas las categorías
+                    categories.forEach(cat => cat.classList.remove('active'));
+                    
+                    // Mostrar la categoría correspondiente
+                    const categoryId = this.getAttribute('data-category');
+                    document.getElementById(categoryId).classList.add('active');
+                    
+                    // Reiniciar animaciones para las tarjetas
+                    const foodCards = document.querySelectorAll('.food-card');
+                    foodCards.forEach((card, index) => {
+                        card.style.animation = 'none';
+                        setTimeout(() => {
+                            card.style.animation = '';
+                            card.style.animationDelay = `${index * 0.1}s`;
+                        }, 10);
+                    });
+                });
+            });
+            
+            // Efecto hover para móviles con touch
+            const foodCards = document.querySelectorAll('.food-card');
+            foodCards.forEach(card => {
+                card.addEventListener('touchstart', function() {
+                    this.classList.add('hover-effect');
+                });
+                
+                card.addEventListener('touchend', function() {
+                    setTimeout(() => {
+                        this.classList.remove('hover-effect');
+                    }, 150);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
